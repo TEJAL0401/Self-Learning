@@ -1,0 +1,25 @@
+<!-- Write a jQuery program to hide all headings on a page when they are clicked. o Also
+find the position of the mouse pointer relative to the left and top edges of the
+document -->
+
+<html>
+    <head>
+        <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+        <script>
+            $(document).ready(function(){
+                $("h1,h2,h3,h4,h5,h6").click(function(){
+                    (this).hide();
+                })
+                $(document).mousemove(function(event){
+                    $(p1).text("Left: " + event.pageX + "right: " + event.pageY  + "bottom: " + event.pageY )
+                })
+            })
+        </script>
+        
+    </head>
+    <body>
+        <p id="p1"> See Mouse Position </p>
+
+    </body>
+</html>

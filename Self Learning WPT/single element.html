@@ -1,0 +1,27 @@
+<!-- Write a jQuery program to get a single element from a selection of elements of a
+HTML page. -->
+
+<html>
+    <head>Single Element</head>
+
+    <body>
+        <div id="a1" style="display: contents;">
+            <p id="p1">Paragraph 1</p>
+            <p id="p2">Paragraph 2</p>
+            <button type="click " id="b1">click</button>
+            
+
+        </div>
+
+        <script src="https://code.jquery.com/jquery-4.0.0.js"></script>
+        <script>
+            $(document).ready(function(){
+                $("#b1").click(function(){
+                      $("#p1").hide();
+                })
+            
+            })
+        </script>
+
+    </body>
+</html>

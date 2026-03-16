@@ -1,0 +1,49 @@
+<html>
+<head>
+<title>Double Click Element</title>
+</head>
+
+<body>
+
+<p id="p1">
+HTML stands for HyperText Markup Language.<br>
+It is the standard language used to<br>
+create web pages on the internet.<br>
+HTML tells the browser what content to display <br>
+and how it should be structured.
+</p>
+
+<button id="b1">Click Me !</button>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+<!-- <script>
+$(document).ready(function(){
+
+    $("#b1").click(function(){
+        $("#p1").hide();
+    });
+
+    $("#b1").dblclick(function(){
+        $("#p1").show();
+    });
+
+});
+</script> -->
+
+<script>
+$(document).ready(function(){
+
+    $("button").click(function(){
+        $(this).hide();
+    });
+
+    $("button").dblclick(function(){
+        $("p").show();
+    });
+
+});
+</script>
+
+</body>
+</html>

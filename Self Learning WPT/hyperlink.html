@@ -1,0 +1,27 @@
+<!-- You are having sample data for the link. 
+ Write jQuery code to change the hyperlink and 
+ the text of an existing link. -->
+
+<html>
+    <head></head>
+    <body>
+        <a id="a1" href="https://www.youtube.com">Youtube</a><br><br>
+
+            <button id="b1">Change Link</button>
+
+
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script>
+            $(document).ready(function(){
+
+                $("#b1").click(function(){
+
+                $(a1).attr("href","https://netmirror.gg/2/en")
+                $(a1).text("NetMirror")
+
+            })
+
+            })
+        </script>
+    </body>
+</html>
